@@ -145,10 +145,10 @@ const Footer: FC = () => {
                   <Mail size={20} />
                 </div>
                 <a
-                  href="mailto:hello@rajsevents.com"
+                  href="mailto:hello@rajsevent.com"
                   className="text-sm md:text-base text-white/60 group-hover:text-white transition-colors"
                 >
-                  hello@rajsevents.com
+                  hello@rajsevent.com
                 </a>
               </div>
             </div>

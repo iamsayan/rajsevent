@@ -47,7 +47,7 @@ const Contact: FC = () => {
         throw new Error("Popup blocked");
       }
     } catch {
-      const mailtoUrl = `mailto:hello@rajsevents.com?subject=New Event Inquiry - ${encodeURIComponent(name)}&body=${encodedText}`;
+      const mailtoUrl = `mailto:hello@rajsevent.com?subject=New Event Inquiry - ${encodeURIComponent(name)}&body=${encodedText}`;
       window.location.href = mailtoUrl;
     }
 
@@ -161,10 +161,10 @@ const Contact: FC = () => {
                     Email Us
                   </h5>
                   <a
-                    href="mailto:hello@rajsevents.com"
+                    href="mailto:hello@rajsevent.com"
                     className="text-premium-charcoal/60 group-hover:text-premium-charcoal transition-colors hover:underline"
                   >
-                    hello@rajsevents.com
+                    hello@rajsevent.com
                   </a>
                 </div>
               </div>

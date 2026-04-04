@@ -150,21 +150,21 @@ const Home: FC = () => {
                 image: "images/ab2326eb-f646-435a-8435-191e4610eb79.jpg",
                 name: "Neel Bhattacharyya",
                 location: "Chandannagar, India",
-                text: "The most professional team I've ever worked with. They turned my daughter's wedding into a royal fairy tale. Absolutely stunning attention to detail.",
+                text: "Raj's Event Management delivered an excellent reception experience. Elegant decoration, delicious catering, and perfectly organized arrangements. Highly recommended!",
               },
               {
                 id: 2,
                 image: "images/ae27f32e-30bf-4d1c-8937-188ff1829e70.jpg",
                 name: "Arijit Majhi",
                 location: "Chandannagar, India",
-                text: "Exceptional service from start to finish. Our corporate gala was executed flawlessly, leaving a lasting impression on our international clients.",
+                text: "Amazing service by Raj's Event Management. Beautiful decoration, smooth arrangements, and great food quality. Truly a professional team.",
               },
               {
                 id: 3,
                 image: "images/39e59a10-c996-4546-b590-242d28809b31.jpg",
-                name: "A. Chatterjee",
-                location: "Durgapur, India",
-                text: "Raj's Event Management truly understands West Bengal's heritage. The decor and catering for our cultural festival were simply breathtaking.",
+                name: "Rupam Banerjee",
+                location: "Chandannagar, India",
+                text: "Raj's Event Management made our anniversary celebration special with lovely decoration, tasty food, and seamless coordination.",
               },
             ].map((client, index) => (
               <motion.div
